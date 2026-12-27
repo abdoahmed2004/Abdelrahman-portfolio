@@ -47,7 +47,7 @@ export const profile: Profile = {
     "I focus on building maintainable, scalable, and reliable software using appropriate technologies and engineering principles.",
   ],
   // Update after deploying (used for SEO/Open Graph absolute URLs).
-  siteUrl: "https://abdelrahman-ahmed.vercel.app",
+  siteUrl: "https://abdelrahman-portfolio-ashen.vercel.app",
 };
 
 export const navLinks = [
