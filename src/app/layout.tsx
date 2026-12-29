@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     title: `${profile.name} — Software Engineer`,
     description:
       "Mobile & full-stack software engineer building complete software solutions across mobile, web, backend, databases and connected systems.",
-   images: ["/images/og-image.jpg"],
+   images: ["/images/og-image.jpeg"],
   },
   robots: {
     index: true,
